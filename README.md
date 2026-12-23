@@ -9,11 +9,11 @@
   <a href="https://github.com/sklaokli/42-school">
     <img src="https://img.shields.io/badge/42%20Bangkok-sklaokli-000000?style=for-the-badge&logo=42&logoColor=white" alt="42 Bangkok" />
   </a>
-  <a href="mailto:sklaokli@z3t4c4.42bangkok.com">
-    <img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  <a href="https://www.linkedin.com/in/sorawit-klaokliang/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge" alt="LinkedIn" />
   </a>
-  <a href="https://github.com/sklaokli">
-    <img src="https://img.shields.io/badge/GitHub-sklaokli-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  <a href="mailto:sklaokli@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </p>
 
@@ -39,24 +39,20 @@ I am a software engineering student at **42 Bangkok**, focused on **systems prog
 | **Languages** | `C` `C++98 / C++20` `Bash` `Python` |
 | **Systems & Concurrency** | `Linux` `POSIX Threads` `Pipes` `Signals` `Multiplexing (epoll/poll)` `Valgrind` |
 | **Networking & DevOps** | `Docker` `NGINX` `MariaDB` `TCP/IP` `Sockets` `HTTP/1.1` |
-| **Tools & Environment** | `Git` `Vim` `VS Code` `Makefile` |
+| **Tools & Environment** | `Git` `Neovim` `tmux` `Makefile` |
 
 ---
 
 ### 🌟 Featured Projects
 
-<div align="center">
-
 | Project | Description | Tech Stack |
 | :--- | :--- | :--- |
 | 🌐 **[42-school](https://github.com/sklaokli/42-school)** | Centralized monorepo showcasing all 42 Common Core projects from Rank 00 to 05 (`common-core/`). | `C`, `C++98`, `Docker`, `Bash` |
 | ⚡ **[webserv](https://github.com/sklaokli/webserv)** | Non-blocking HTTP/1.1 web server from scratch using I/O multiplexing (`epoll`/`poll`), CGI handler, and routing. | `C++98`, `Sockets`, `HTTP/1.1` |
+| 🐳 **[Inception](https://github.com/sklaokli/42-school/tree/main/common-core/05-inception)** | Multi-container Docker Compose infrastructure (NGINX, WordPress, MariaDB, Redis, Adminer, GoAccess, FTP) built from Debian Bookworm. | `Docker`, `NGINX`, `MariaDB` |
 | 🐚 **[minishell](https://github.com/sklaokli/42-school/tree/main/common-core/03-minishell)** | Fully functional UNIX command-line shell with tokenizer, AST parser, pipelines, heredocs, and environment expansions. | `C`, `UNIX Processes`, `Signals` |
 | 🍝 **[philosophers](https://github.com/sklaokli/42-school/tree/main/common-core/03-philosophers)** | Dining Philosophers multithreading simulation solving race conditions and deadlocks using POSIX threads and mutexes. | `C`, `pthreads`, `Mutexes` |
 | 🎯 **[miniRT](https://github.com/sklaokli/42-school/tree/main/common-core/04-minirt)** | Minimalist raytracing engine computing rays, camera projections, shadows, and ambient/diffuse illumination with MLX42. | `C`, `MLX42`, `Linear Algebra` |
-| 📊 **[push_swap](https://github.com/sklaokli/42-school/tree/main/common-core/02-push-swap)** | Algorithmic stack-sorting program optimizing instruction count within strict space and operational constraints. | `C`, `Algorithms`, `Complexity` |
-
-</div>
 
 ---
 
