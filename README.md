@@ -34,16 +34,12 @@ I am a software engineering student at **42 Bangkok**, focused on **systems prog
 
 ### 🛠️ Tech Stack & Skills
 
-<div align="center">
-
 | Domain | Technologies |
 | :--- | :--- |
-| **Languages** | ![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/C++98%20%2F%20C++20-00599C?style=flat-square&logo=c%2B%2B&logoColor=white) ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnu-bash&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) |
-| **Systems & Concurrency** | ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black) ![POSIX](https://img.shields.io/badge/POSIX_Threads-3776AB?style=flat-square&logo=linux&logoColor=white) `Pipes` `Signals` `Multiplexing (epoll/poll)` `Valgrind` |
-| **Networking & DevOps** | ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![NGINX](https://img.shields.io/badge/NGINX-009639?style=flat-square&logo=nginx&logoColor=white) ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=flat-square&logo=mariadb&logoColor=white) `TCP/IP` `Sockets` `HTTP/1.1` |
-| **Tools & Environment** | ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![Vim](https://img.shields.io/badge/Vim-019733?style=flat-square&logo=vim&logoColor=white) ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white) ![Make](https://img.shields.io/badge/Makefile-000000?style=flat-square&logo=gnu&logoColor=white) |
-
-</div>
+| **Languages** | `C` `C++98 / C++20` `Bash` `Python` |
+| **Systems & Concurrency** | `Linux` `POSIX Threads` `Pipes` `Signals` `Multiplexing (epoll/poll)` `Valgrind` |
+| **Networking & DevOps** | `Docker` `NGINX` `MariaDB` `TCP/IP` `Sockets` `HTTP/1.1` |
+| **Tools & Environment** | `Git` `Vim` `VS Code` `Makefile` |
 
 ---
 
