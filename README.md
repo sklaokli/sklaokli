@@ -47,12 +47,12 @@ I am a software engineering student at **42 Bangkok**, focused on **systems prog
 
 | Project | Description | Tech Stack |
 | :--- | :--- | :--- |
-| 🌐 **[42-school](https://github.com/sklaokli/42-school)** | Centralized monorepo showcasing all 42 Common Core projects from Rank 00 to 05 (`common-core/`). | `C`, `C++98`, `Docker`, `Bash` |
+| 🌐 **[42-school](https://github.com/sklaokli/42-school)** | Curriculum hub indexing all 42 Bangkok Common Core projects (Rank 00 to 05) and standalone repos. | `C`, `C++98`, `Docker`, `Bash` |
 | ⚡ **[webserv](https://github.com/sklaokli/webserv)** | Non-blocking HTTP/1.1 web server from scratch using I/O multiplexing (`epoll`/`poll`), CGI handler, and routing. | `C++98`, `Sockets`, `HTTP/1.1` |
-| 🐳 **[Inception](https://github.com/sklaokli/42-school/tree/main/common-core/05-inception)** | Multi-container Docker Compose infrastructure (NGINX, WordPress, MariaDB, Redis, Adminer, GoAccess, FTP) built from Debian Bookworm. | `Docker`, `NGINX`, `MariaDB` |
-| 🐚 **[minishell](https://github.com/sklaokli/42-school/tree/main/common-core/03-minishell)** | Fully functional UNIX command-line shell with tokenizer, AST parser, pipelines, heredocs, and environment expansions. | `C`, `UNIX Processes`, `Signals` |
-| 🍝 **[philosophers](https://github.com/sklaokli/42-school/tree/main/common-core/03-philosophers)** | Dining Philosophers multithreading simulation solving race conditions and deadlocks using POSIX threads and mutexes. | `C`, `pthreads`, `Mutexes` |
-| 🎯 **[miniRT](https://github.com/sklaokli/42-school/tree/main/common-core/04-minirt)** | Minimalist raytracing engine computing rays, camera projections, shadows, and ambient/diffuse illumination with MLX42. | `C`, `MLX42`, `Linear Algebra` |
+| 🐳 **[Inception](https://github.com/sklaokli/Inception)** | Multi-container Docker Compose infrastructure (NGINX, WordPress, MariaDB, Redis, Adminer, GoAccess, FTP) built from Debian Bookworm. | `Docker`, `NGINX`, `MariaDB` |
+| 🐚 **[minishell](https://github.com/sklaokli/minishell)** | Fully functional UNIX command-line shell with tokenizer, AST parser, pipelines, heredocs, and environment expansions. | `C`, `UNIX Processes`, `Signals` |
+| 🍝 **[philosophers](https://github.com/sklaokli/philosophers)** | Dining Philosophers multithreading simulation solving race conditions and deadlocks using POSIX threads and mutexes. | `C`, `pthreads`, `Mutexes` |
+| 🎯 **[miniRT](https://github.com/sklaokli/miniRT)** | Minimalist raytracing engine computing rays, camera projections, shadows, and ambient/diffuse illumination with MLX42. | `C`, `MLX42`, `Linear Algebra` |
 
 ---
 
