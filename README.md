@@ -1,61 +1,25 @@
-<div align="center">
+# Sorawit Klaokliang (`sklaokli`)
 
-# Hi there, I'm Sorawit Klaokliang 👋
-### Software Engineering Student @ [42 Bangkok](https://42bangkok.com) (`sklaokli`)
+Software engineering student at **[42 Bangkok](https://42bangkok.com)** (KMITL) · Bangkok, Thailand
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=38BDF8&center=true&vCenter=true&width=500&lines=Low-Level+%26+Systems+Programming;C+%2F+C%2B%2B+Developer;UNIX+Pragmatist+%26+Problem+Solver;42+Bangkok+Common+Core+Graduate)](https://git.io/typing-svg)
-
-<p align="center">
-  <a href="https://github.com/sklaokli/42-school">
-    <img src="https://img.shields.io/badge/42%20Bangkok-sklaokli-000000?style=for-the-badge&logo=42&logoColor=white" alt="42 Bangkok" />
-  </a>
-  <a href="https://www.linkedin.com/in/sorawit-klaokliang/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge" alt="LinkedIn" />
-  </a>
-  <a href="mailto:sklaokli@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-</p>
-
-</div>
+[LinkedIn](https://www.linkedin.com/in/sorawit-klaokliang/) · [sklaokli@gmail.com](mailto:sklaokli@gmail.com)
 
 ---
 
-### 🚀 About Me
+Started with zero programming background in May 2024 and have completed **14 / 16** projects in the 42 Common Core — building UNIX shells, 3D ray tracers, multi-container infrastructure, and networking tools from scratch.
 
-I am a software engineering student at **42 Bangkok**, focused on **systems programming**, **low-level computing**, **concurrency**, and **network architectures**.
+Currently building **[webserv](https://github.com/sklaokli/webserv)** (a non-blocking HTTP/1.1 server in C++98) and exploring systems programming, DevOps/infrastructure, computer graphics, and game development.
 
-* 🔭 **Currently Focusing On**: Modern C++, distributed systems, operating system primitives, and backend infrastructure.
-* 🎓 **42 Curriculum**: Completed the rigorous **42 Common Core** (Ranks `00` through `05`), building UNIX shells, HTTP servers, raytracers, and multi-threaded simulations under strict **Norminette** standards.
-* 🧠 **Core Philosophy**: Understanding abstractions from first principles by implementing libc, memory allocators, pipelines, and networking engines from scratch.
-* 💬 **Ask Me About**: C, C++, POSIX threads, UNIX signals & sockets, Docker, and algorithmic complexity.
+### Selected Projects
 
----
-
-### 🛠️ Tech Stack & Skills
-
-| Domain | Technologies |
-| :--- | :--- |
-| **Languages** | `C` `C++98 / C++20` `Bash` `Python` |
-| **Systems & Concurrency** | `Linux` `POSIX Threads` `Pipes` `Signals` `Multiplexing (epoll/poll)` `Valgrind` |
-| **Networking & DevOps** | `Docker` `NGINX` `MariaDB` `TCP/IP` `Sockets` `HTTP/1.1` |
-| **Tools & Environment** | `Git` `Neovim` `tmux` `Makefile` |
-
----
-
-### 🌟 Featured Projects
-
-| Project | Description | Tech Stack |
+| Project | Summary | Stack |
 | :--- | :--- | :--- |
-| 🌐 **[42-school](https://github.com/sklaokli/42-school)** | Centralized monorepo showcasing all 42 Common Core projects from Rank 00 to 05 (`common-core/`). | `C`, `C++98`, `Docker`, `Bash` |
-| ⚡ **[webserv](https://github.com/sklaokli/webserv)** | Non-blocking HTTP/1.1 web server from scratch using I/O multiplexing (`epoll`/`poll`), CGI handler, and routing. | `C++98`, `Sockets`, `HTTP/1.1` |
-| 🐳 **[Inception](https://github.com/sklaokli/42-school/tree/main/common-core/05-inception)** | Multi-container Docker Compose infrastructure (NGINX, WordPress, MariaDB, Redis, Adminer, GoAccess, FTP) built from Debian Bookworm. | `Docker`, `NGINX`, `MariaDB` |
-| 🐚 **[minishell](https://github.com/sklaokli/42-school/tree/main/common-core/03-minishell)** | Fully functional UNIX command-line shell with tokenizer, AST parser, pipelines, heredocs, and environment expansions. | `C`, `UNIX Processes`, `Signals` |
-| 🍝 **[philosophers](https://github.com/sklaokli/42-school/tree/main/common-core/03-philosophers)** | Dining Philosophers multithreading simulation solving race conditions and deadlocks using POSIX threads and mutexes. | `C`, `pthreads`, `Mutexes` |
-| 🎯 **[miniRT](https://github.com/sklaokli/42-school/tree/main/common-core/04-minirt)** | Minimalist raytracing engine computing rays, camera projections, shadows, and ambient/diffuse illumination with MLX42. | `C`, `MLX42`, `Linear Algebra` |
+| **[webserv](https://github.com/sklaokli/webserv)** *(in progress)* | Non-blocking HTTP/1.1 web server with `poll()`, NGINX-style config, and CGI | `C++98` `Sockets` `HTTP/1.1` |
+| **[42-school](https://github.com/sklaokli/42-school)** | 42 Bangkok monorepo (`14/16` Common Core): [minishell](https://github.com/sklaokli/42-school/tree/main/common-core/03-minishell), [miniRT](https://github.com/sklaokli/42-school/tree/main/common-core/04-minirt), [Inception](https://github.com/sklaokli/42-school/tree/main/common-core/05-inception), [philosophers](https://github.com/sklaokli/42-school/tree/main/common-core/03-philosophers), [so_long](https://github.com/sklaokli/42-school/tree/main/common-core/02-so-long) | `C` `C++98` `Docker` `Bash` |
+| **[dotfiles](https://github.com/sklaokli/dotfiles)** | Minimal keyboard-first Debian/Ubuntu & WSL2 setup with idempotent install and Docker tests | `Bash` `Neovim` `tmux` `Ghostty` `keyd` |
 
----
+### Stack
 
-<div align="center">
-  <sub>Designed with ❤️ by <a href="https://github.com/sklaokli">sklaokli</a></sub>
-</div>
+- **Languages:** `C` · `C++98` · `Bash` · `Python`
+- **Systems & Networking:** `Linux` · `POSIX threads` · `UNIX signals & sockets` · `poll()` · `HTTP/1.1` · `Valgrind`
+- **Infra & Tools:** `Docker` · `NGINX` · `MariaDB` · `Git` · `Makefile` · `Neovim` · `tmux`
