@@ -3,7 +3,7 @@
 # Hi there, I'm Sorawit Klaokliang 👋
 ### Software Engineering Student @ [42 Bangkok](https://42bangkok.com) (`sklaokli`)
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=38BDF8&center=true&vCenter=true&width=500&lines=Low-Level+%26+Systems+Programming;C+%2F+C%2B%2B+Developer;UNIX+Pragmatist+%26+Problem+Solver;42+Bangkok+Common+Core+Graduate)](https://git.io/typing-svg)
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=38BDF8&center=true&vCenter=true&width=500&lines=Low-Level+%26+Systems+Programming;C+%2F+C%2B%2B+Developer;UNIX+Pragmatist+%26+Problem+Solver;42+Bangkok+Common+Core+%2814%2F16%29)
 
 <p align="center">
   <a href="https://github.com/sklaokli/42-school">
@@ -26,7 +26,7 @@
 I am a software engineering student at **42 Bangkok**, focused on **systems programming**, **low-level computing**, **concurrency**, and **network architectures**.
 
 * 🔭 **Currently Focusing On**: Modern C++, distributed systems, operating system primitives, and backend infrastructure.
-* 🎓 **42 Curriculum**: Completed the rigorous **42 Common Core** (Ranks `00` through `05`), building UNIX shells, HTTP servers, raytracers, and multi-threaded simulations under strict **Norminette** standards.
+* 🎓 **42 Curriculum**: Completed **14 / 16** projects in the **42 Common Core** (currently building **webserv**), writing UNIX shells, HTTP servers, raytracers, and multi-threaded simulations under strict **Norminette** standards.
 * 🧠 **Core Philosophy**: Understanding abstractions from first principles by implementing libc, memory allocators, pipelines, and networking engines from scratch.
 * 💬 **Ask Me About**: C, C++, POSIX threads, UNIX signals & sockets, Docker, and algorithmic complexity.
 
