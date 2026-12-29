@@ -1,9 +1,10 @@
 <div align="center">
 
-# Hi there, I'm Sorawit Klaokliang 👋
-### Software Engineering Student @ [42 Bangkok](https://42bangkok.com) (`sklaokli`)
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=38BDF8&center=true&vCenter=true&width=500&lines=Low-Level+%26+Systems+Programming;C+%2F+C%2B%2B+Developer;UNIX+Pragmatist+%26+Problem+Solver;42+Bangkok+Common+Core+Graduate)](https://git.io/typing-svg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg" />
+  <img alt="Sorawit Klaokliang (sklaokli) — 42 Bangkok" src="assets/header-dark.svg" width="100%" />
+</picture>
 
 <p align="center">
   <a href="https://github.com/sklaokli/42-school">
